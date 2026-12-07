@@ -1,0 +1,24 @@
+{
+  "account": "enquiries",
+  "payload": {
+    "event_name": "quote_sent",
+    "quote_number": 2003,
+    "title": "EVT-0142 availability: live trio",
+    "quote_url": "https://go.quotientapp.com/q/sample-2003",
+    "from": "Bookings Team",
+    "for": "Tom Reyes",
+    "quote_for": {
+      "name_first": "Tom",
+      "name_last": "Reyes",
+      "email": "bookings@thereyestrio.example.com",
+      "company_name": "The Reyes Trio"
+    },
+    "first_sent": "2027-01-04T09:10:00.000Z",
+    "valid_until": "2027-02-28T00:00:00.000Z",
+    "quote_status": "awaiting_acceptance",
+    "currency": "GBP",
+    "amounts_are": "tax_exclusive",
+    "total_includes_tax": 2880,
+    "total_excludes_tax": 2400
+  }
+}

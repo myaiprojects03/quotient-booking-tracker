@@ -1,0 +1,34 @@
+{
+  "account": "proposals",
+  "payload": {
+    "event_name": "customer_viewed",
+    "quote_number": 1001,
+    "title": "EVT-0142 Spring Gala: entertainment package",
+    "quote_url": "https://go.quotientapp.com/q/sample-1001",
+    "from": "Bookings Team",
+    "for": "Olivia Hart",
+    "quote_for": {
+      "name_first": "Olivia",
+      "name_last": "Hart",
+      "email": "olivia.hart@example.com",
+      "company_name": "Hart & Co Events"
+    },
+    "first_sent": "2027-01-05T10:00:00.000Z",
+    "valid_until": "2027-02-28T00:00:00.000Z",
+    "quote_status": "awaiting_acceptance",
+    "currency": "GBP",
+    "amounts_are": "tax_exclusive",
+    "total_includes_tax": 7800,
+    "total_excludes_tax": 6500,
+    "viewed": {
+      "when": "2027-01-07T11:00:00.000Z",
+      "total_views": 2,
+      "by": {
+        "name_first": "Olivia",
+        "name_last": "Hart",
+        "email": "olivia.hart@example.com",
+        "company_name": "Hart & Co Events"
+      }
+    }
+  }
+}

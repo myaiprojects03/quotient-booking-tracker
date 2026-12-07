@@ -1,0 +1,24 @@
+{
+  "account": "contracts",
+  "payload": {
+    "event_name": "quote_sent",
+    "quote_number": 3001,
+    "title": "EVT-0142 contract: DJ set",
+    "quote_url": "https://go.quotientapp.com/q/sample-3001",
+    "from": "Bookings Team",
+    "for": "Marcus Lee",
+    "quote_for": {
+      "name_first": "Marcus",
+      "name_last": "Lee",
+      "email": "marcus.lee@example.com",
+      "company_name": ""
+    },
+    "first_sent": "2027-01-09T10:00:00.000Z",
+    "valid_until": "2027-02-28T00:00:00.000Z",
+    "quote_status": "awaiting_acceptance",
+    "currency": "GBP",
+    "amounts_are": "tax_exclusive",
+    "total_includes_tax": 1080,
+    "total_excludes_tax": 900
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "account": "proposals",
+  "payload": {
+    "event_name": "quote_sent",
+    "quote_number": 1002,
+    "title": "EVT-0157 Product launch: host and DJ",
+    "quote_url": "https://go.quotientapp.com/q/sample-1002",
+    "from": "Bookings Team",
+    "for": "Ben Shaw",
+    "quote_for": {
+      "name_first": "Ben",
+      "name_last": "Shaw",
+      "email": "ben.shaw@example.com",
+      "company_name": "Northwind Ltd"
+    },
+    "first_sent": "2027-01-02T09:00:00.000Z",
+    "valid_until": "2027-02-28T00:00:00.000Z",
+    "quote_status": "awaiting_acceptance",
+    "currency": "GBP",
+    "amounts_are": "tax_exclusive",
+    "total_includes_tax": 3840,
+    "total_excludes_tax": 3200
+  }
+}
